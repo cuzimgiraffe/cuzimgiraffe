@@ -5,6 +5,7 @@
   "country": "de",
   "about": "I do stuff",
   "profileBanner": "premium-red-team",
+  "festiveHat": null,
   "shouldShowCrown": true,
   "linkedInUsername": "mick-voegeli",
   "githubUsername": "fuckthatgiraffe",
@@ -14,14 +15,14 @@
   "redditUsername": "",
   "discordUsername": "cuzimgiraffe",
   "calendlyUrl": "",
-  "totalPoints": 97039,
+  "totalPoints": 97117,
   "displayedCertificateTypes": [
     "SEC0"
   ],
   "badgesNumber": 76,
-  "completedRoomsNumber": 628,
-  "streak": 218,
-  "largestStreak": 218,
+  "completedRoomsNumber": 630,
+  "streak": 219,
+  "largestStreak": 219,
   "rank": 849,
   "topPercentage": 1,
   "isInTopTenPercent": true,
@@ -29,7 +30,7 @@
   "userRole": "student",
   "leagueTier": "diamond",
   "capabilityScore": {
-    "value": 100.88,
+    "value": 100.89,
     "pov": "red"
   },
   "isPrivateProfile": false,
