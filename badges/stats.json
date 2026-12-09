@@ -15,14 +15,14 @@
   "redditUsername": "",
   "discordUsername": "cuzimgiraffe",
   "calendlyUrl": "",
-  "totalPoints": 97117,
+  "totalPoints": 97179,
   "displayedCertificateTypes": [
     "SEC0"
   ],
   "badgesNumber": 76,
-  "completedRoomsNumber": 630,
-  "streak": 219,
-  "largestStreak": 219,
+  "completedRoomsNumber": 632,
+  "streak": 220,
+  "largestStreak": 220,
   "rank": 849,
   "topPercentage": 1,
   "isInTopTenPercent": true,
@@ -30,7 +30,7 @@
   "userRole": "student",
   "leagueTier": "diamond",
   "capabilityScore": {
-    "value": 100.89,
+    "value": 99.86,
     "pov": "red"
   },
   "isPrivateProfile": false,
