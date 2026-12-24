@@ -15,22 +15,22 @@
   "redditUsername": "",
   "discordUsername": "cuzimgiraffe",
   "calendlyUrl": "",
-  "totalPoints": 98815,
+  "totalPoints": 98883,
   "displayedCertificateTypes": [
     "SEC0"
   ],
   "badgesNumber": 77,
-  "completedRoomsNumber": 653,
-  "streak": 233,
-  "largestStreak": 233,
-  "rank": 834,
+  "completedRoomsNumber": 654,
+  "streak": 235,
+  "largestStreak": 235,
+  "rank": 833,
   "topPercentage": 1,
   "isInTopTenPercent": true,
   "badgeImageURL": "https://tryhackme-badges.s3.amazonaws.com/cuzimgiraffe.png",
   "userRole": "student",
   "leagueTier": "diamond",
   "capabilityScore": {
-    "value": 100.96,
+    "value": 100.99,
     "pov": "red"
   },
   "isPrivateProfile": false,
